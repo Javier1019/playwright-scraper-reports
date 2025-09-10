@@ -1,0 +1,38 @@
+{
+  "scraping": {
+    "headless": true,
+    "timeout": 30000,
+    "maxRetries": 3,
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+  },
+  "reports": {
+    "outputDir": "./reports",
+    "formats": ["pdf", "excel", "json"],
+    "includeCharts": true,
+    "includeSummary": true
+  },
+  "sites": {
+    "default": "books-toscrape",
+    "custom": {
+      "name": "Custom Site",
+      "baseUrl": "https://example.com",
+      "selectors": {
+        "productContainer": ".product",
+        "name": ".product-name",
+        "price": ".price",
+        "image": "img",
+        "link": "a"
+      }
+    }
+  },
+  "monitoring": {
+    "enabled": false,
+    "interval": 3600000,
+    "alertThreshold": 0.1,
+    "emailNotifications": false
+  }
+}
