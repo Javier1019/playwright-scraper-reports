@@ -5,8 +5,10 @@
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",
-    "scrape": "node src/scraper.js",
+    "scrape": "node src/index.js scrape",
     "test": "node src/test-scraper.js",
+    "demo": "node demo.js full",
+    "demo:monitoring": "node demo.js monitoring",
     "install-playwright": "npx playwright install"
   },
   "keywords": [
